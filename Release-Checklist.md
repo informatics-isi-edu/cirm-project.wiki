@@ -1,4 +1,4 @@
-# Pre-Release Checklist
+# Release Checklist
 
 This is an initial draft of a checklist for releasing CIRM.
 
@@ -8,13 +8,15 @@ We won't repeat all of the standard procedures that should be followed by any of
 
 1. Our CI server (`cirm-dev`) should be tracking the latest master branches of code for all relevant repos.
 2. We should check the CI server to see that all of the features are working correctly.
-  - if tests fail, we should report them to the appropriate developer(s), file issues, and track until completed and repeated from step 1.
+  - if tests fail, we should report them to the appropriate developer(s), file issues, track until completed, and repeat from step 1.
 3. We then tag the repos.
 4. Re-deploy, VM-rebuild, of the staging server (`cirm-staging`)
 5. Test the staging server to confirm that all of the tagged, deployed code works correctly for the CIRM use case.
-  - if tests fail, report to developer(s), file issues, track until completed and repeat from step 1.
+  - if tests fail, report to developer(s), file issues, track until completed, and repeat from step 1.
 6. Schedule a deployment window with the users (in this case, check with Seth and Rianna at BCC)
-7. Then deploy to the production server (`cirm.isrd.isi.edu`).
+7. Then deploy to the production server (`cirm.isrd.isi.edu`)
+8. Post-release test to make sure the updated site is working correctly.
+  - Follow the shortlist of tests again to confirm.
 
 ## Shortlist of tests
 
