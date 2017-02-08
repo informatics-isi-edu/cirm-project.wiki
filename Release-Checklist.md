@@ -60,6 +60,27 @@ Things to check for:
   - Does the home page link (found in the upper left of the page) return you to the correct page?
 - [ ] Are each of the entry links (from the navbar, from the home page, etc.) working correctly and the respective app loads and functions correctly?
 - [ ] Is the correct list of "Attributes" found in the Facet control for each searchable table?
+  - The following attributes will be preselected:
+    - `Experiment`
+      - `Submitted By`
+      - `Probe`
+      - `Experiment Type`
+    - `Scan`
+      - `Submitted By`
+      - `Species`
+      - `Age`
+      - `Gene`
+      - `Probe`
+    - `Slide`
+      - `Seq.`
+      - `Comment`
+      - `Number of Scans`
+    - `Specimen`
+      - `Submitted By`
+      - `Species`
+      - `Age`
+      - `Gene`
+      - `Tissue`
 - [ ] Is the text search on the facets control working correctly (i.e., the reverse index has been properly setup and updated)? This should be tested for each searchable table (e.g., Specimen, Experiment, Slide, Scan).
 - [ ] Are the printer controls working? This can be difficult to fully test until production but some limited, basic test should be performed if possible.
 - [ ] Are any links (within records) that involve special characters (e.g., "...H&E...") broken?
