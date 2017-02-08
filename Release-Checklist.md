@@ -1,5 +1,3 @@
-# Release Checklist
-
 This is an initial draft of a checklist for releasing CIRM.
 
 ## Overall procedure
