@@ -86,12 +86,15 @@ Things to check for:
 - [ ] Are any links (within records) that involve special characters (e.g., "...H&E...") broken?
 - [ ] Are the edit permissions set correctly?
   - Create a Specimen
-  - Add Genes
+    - Add Genes
+    - Delete Genes
   - Create an Experiment
-  - Add Probes
-  - Remove Genes and Probes
-  - Delete Specimen and Experiment
-  - etc.
+    - Add Probes
+    - Remove Probes
+    - Add Slide
+    - Remove Slide
+  - Delete Specimen 
+  - Delete Experiment
 - [ ] Is the image viewer working correctly?
   - We have one image loaded on dev and staging that allows testing.
   - Is the image correctly visible?
