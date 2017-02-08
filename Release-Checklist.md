@@ -22,12 +22,41 @@ Each upstream repo should have its own automated tests and we can begin by check
 
 Things to check for:
 
-- [ ] Is the home page correct (either a static page for the use case, or a redirect into Chaise)?
+- [ ] Is the home page correct (either a static page for the use case, or a redirect into Chaise search of the **Scan** table)?
 - [ ] Is login / logout working correctly?
 - [ ] Are the navbar menus correct? and are the working correctly?
   - Do the links take you to the correct app via its permalink?
   - Does the app correctly refresh itself when only the fragment identifier changes?
   - If the use case has a navbar on static pages is it consistent with the configured navbar on the Chaise apps?
+    - The following menus and submenus will be present:
+      - `Dashboard`
+        - `Scans by Date`
+        - `Scans by Species`
+        - `Scans by Probe`
+        - `Scans by Gene`
+      - `Search`
+        - `Experiment`
+        - `Scan`
+        - `Slide`
+        - `Specimen`
+      - `Create`
+        - `Experiment`
+        - `Slide`
+        - `Specimen`
+      - `Vocabulary`
+        - `Experiment Type`
+        - `Gene`
+        - `Probe`
+        - `Species`
+        - `Tissue`
+      - `Admin`
+        - `Box Label Printer`
+          - `Check Connection`
+          - `Get Status`
+        - `Slide Label Printer`
+          - `Check Connection`
+          - `Get Status`
+      - `Users`
   - Does the home page link (found in the upper left of the page) return you to the correct page?
 - [ ] Are each of the entry links (from the navbar, from the home page, etc.) working correctly and the respective app loads and functions correctly?
 - [ ] Is the correct list of "Attributes" found in the Facet control for each searchable table?
