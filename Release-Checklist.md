@@ -39,10 +39,12 @@ Things to check for:
         - `Scan`
         - `Slide`
         - `Specimen`
+        - `Collection`
       - `Create`
         - `Experiment`
         - `Slide`
         - `Specimen`
+        - `Collection`
       - `Vocabulary`
         - `Experiment Type`
         - `Gene`
