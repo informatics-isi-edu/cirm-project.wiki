@@ -73,6 +73,7 @@ Things to check for:
       - `Age`
       - `Gene`
       - `Probe`
+      - `Experiment Type`
     - `Slide`
       - `Seq.`
       - `Number of Scans`
