@@ -75,7 +75,6 @@ Things to check for:
       - `Probe`
     - `Slide`
       - `Seq.`
-      - `Comment`
       - `Number of Scans`
     - `Specimen`
       - `Submitted By`
