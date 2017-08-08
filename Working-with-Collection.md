@@ -18,14 +18,13 @@ Click the `Submit Data` button. For example, if you entered `My Collection` in t
 
 
 ### 2. Adding Scans to the Collection
-Click the `Show All Related Records` link. You will get a page like:
-
+After a new `Collection` is created, you are supposed to see an empty `Scan` table on the page. If you don't see it, click `Show All Related Records` at the upper right corner of the page. You will get a page like:
 
 [[/images/related_scans.png|Scans Collection]]
 
 
 #### 2.1 Add a Scan
-Click the `Add` button. You will get the `Create Collection Scan Record` page:
+Click the `Add` button on top of the `Scan` table. You will get the `Create Collection Scan Record` page:
 
 
 [[/images/create_collection_scan_record.png|Create Collection Scan Record]]
