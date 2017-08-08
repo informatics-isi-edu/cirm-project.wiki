@@ -46,7 +46,7 @@ In the `Search` text box, apply a filter for the selected scans. For example, en
 
 
 #### 2.4 Choose a Scan
-In the `Action` column, click the scan you want to be added to the collection. You will get a page like:
+In the `Actions` column, click the scan you want to be added to the collection. You will get a page like:
 
 
 [[/images/selected_scan.png|Selected Scan]]
