@@ -65,7 +65,7 @@ To include additional scans into the collection, repeat the steps `2.1` to `2.5`
 
 
 ### 3. Removing a Scan from the Collection
-Click the `Unlink` icon of the scan you want to remove from the collection. A confirmation pop-up window will show up. Click `Delete`.
+In the `Actions` column, click the `Unlink` icon of the scan you want to remove from the collection. A confirmation pop-up window will show up. Click `Delete`.
 
 ### 4. Deleting a Collection
 You need first to remove all the scans from the collection (see step `3`).
