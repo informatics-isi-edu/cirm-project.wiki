@@ -98,7 +98,6 @@ Things to check for:
   - Delete Specimen 
   - Delete Experiment
 - [ ] Is the image viewer working correctly?
-  - We have one image loaded on dev and staging that allows testing.
   - Is the image correctly visible?
   - Do the controls (zoom in/out, reset) working correctly? This must be tested from the blue button controls not just within the OSD iframe.
   - Does the screen shot feature work?
