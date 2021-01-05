@@ -98,4 +98,3 @@ Things to check for:
   - Does the screen shot feature work?
   - Can you add/remove an image annotation?
   - Can you search within the image annotations?
-- [ ] Are the Dashboard plots rendering correctly?
